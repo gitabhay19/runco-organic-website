@@ -9,6 +9,7 @@ Static site: no build step, no database, no framework. Upload the files and it r
 | `index.html` | Homepage: headline, three client videos, two client messages, the 30-Day Authority Sprint offer with both guarantees, contact, five FAQs |
 | `authority-score.html` | Tool for cold DMs, not linked from the homepage: eight-question quiz that scores a founder's online presence |
 | `30-day-video-plan.html` | Tool for cold DMs, not linked from the homepage: visitors enter who they help, get a 12-video plan, then send it to your WhatsApp |
+| `interiors/` | Pitch page for interior firms, at runcogrowth.com/interiors. Not linked from the homepage and hidden from Google. Settings are at the top of its `index.html` |
 | `assets/styles.css`, `assets/site.js` | Design and behaviour for all pages |
 | `assets/*.woff2` | Fonts, self-hosted for speed (Bricolage Grotesque, Instrument Serif and Geist, SIL Open Font License) |
 | `assets/og.jpg` | Preview image shown when the link is shared on WhatsApp, X, LinkedIn |
