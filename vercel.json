@@ -1,5 +1,6 @@
 {
   "redirects": [
-    { "source": "/interiors/:path*", "destination": "/", "permanent": false }
+    { "source": "/interiors", "destination": "/", "permanent": false },
+    { "source": "/interiors/", "destination": "/", "permanent": false }
   ]
 }
