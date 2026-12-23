@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/interiors/:path*", "destination": "/", "permanent": false }
+  ]
+}
