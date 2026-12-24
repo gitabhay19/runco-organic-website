@@ -1,14 +1,13 @@
-# Runco Growth website
+# RunCo website
 
-One page for interior and modular kitchen firms in Bangalore. No build step: a push to `main` publishes it at runcogrowth.com through Vercel.
+Founder video ads for skincare brands. No build step: a push to `main` publishes it at runcogrowth.com through Vercel.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole page. Its settings (projects, areas, WhatsApp number) are in the `PAGE` block at the top |
-| `preview.png` | Preview image shown when the link is shared |
-| `404.html` | Error page |
-| `vercel.json` | Forwards the old `/interiors` link to the homepage |
-| `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Site icons |
-| `robots.txt`, `sitemap.xml` | The two files Google reads first |
+| `index.html` | The whole homepage. Contact links are in the `LINKS` block |
+| `settings.json` | How many founding places are left. Change this one number |
+| `start/`, `privacy/`, `terms/`, `refunds/`, `404.html`, `pages.css` | The smaller pages |
+| `share.png` | Preview image shown when the link is shared |
+| `vercel.json` | Hosting settings |
 
-The earlier video editing website is saved in full as the git tag `video-editing-homepage`.
+The earlier interior firms website is saved in full as the git tag `interior-firms-homepage`.

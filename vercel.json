@@ -1,6 +1,8 @@
 {
-  "redirects": [
-    { "source": "/interiors", "destination": "/", "permanent": false },
-    { "source": "/interiors/", "destination": "/", "permanent": false }
+  "trailingSlash": true,
+  "headers": [
+    { "source": "/settings.json", "headers": [{ "key": "Cache-Control", "value": "no-store" }] },
+    { "source": "/for/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Referrer-Policy", "value": "no-referrer" }] },
+    { "source": "/v/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
   ]
 }
